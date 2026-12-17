@@ -1,0 +1,18 @@
+# Numerical computing
+numpy
+
+# Deep learning
+torch
+
+# Data analysis
+pandas
+
+# Data visualization
+matplotlib
+
+# Reinforcement learning environment interface
+gymnasium
+
+# Jupyter notebook
+jupyter
+ipykernel

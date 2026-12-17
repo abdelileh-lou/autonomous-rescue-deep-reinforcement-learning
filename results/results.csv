@@ -1,0 +1,6 @@
+name,mean_reward,std_reward,success_rate,victim_rescued_rate,death_rate,mean_collisions,mean_wall_bumps,mean_hazard_hits,mean_steps,mean_steps_success
+Random | static env,-5.43,0.87,0.0,30.0,0.0,140.67,140.67,0.0,1000.0,
+Random | dynamic env,-5.64,0.81,0.0,20.0,0.0,143.13,143.13,0.0,1000.0,
+DQN | static env,-5.2,2.61,23.33,43.33,0.0,263.37,263.37,0.0,958.53,822.29
+DQN | dynamic env (no retrain),-7.86,3.64,0.0,43.33,13.33,307.83,305.57,2.27,966.17,
+PPO | dynamic env (trained),6.35,4.11,83.33,83.33,0.0,8.87,8.17,0.7,392.47,270.96
