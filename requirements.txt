@@ -1,18 +1,28 @@
-# Numerical computing
-numpy
+# ==========================================
+# Autonomous Rescue Using Deep Reinforcement Learning
+# DQN - PPO | Static and Dynamic Environments
+# ==========================================
 
-# Deep learning
-torch
+# Python compatibility: Python 3.10 - 3.12
 
-# Data analysis
-pandas
+# Deep Learning
+torch>=2.1.0,<3.0.0
 
-# Data visualization
-matplotlib
+# Numerical Computing
+numpy>=1.24,<2.0
 
-# Reinforcement learning environment interface
-gymnasium
+# Data Processing
+pandas>=2.0,<3.0
 
-# Jupyter notebook
-jupyter
-ipykernel
+# Data Visualization
+matplotlib>=3.7,<4.0
+
+# Reinforcement Learning Environment Interface
+gymnasium>=0.29,<2.0
+
+# Jupyter Notebook Environment
+jupyterlab>=4.0,<5.0
+ipykernel>=6.0,<7.0
+
+# Scientific Computing
+scipy>=1.10,<2.0
